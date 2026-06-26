@@ -1,0 +1,18 @@
+{% extends 'base.html' %}
+{% block title %}Inicio - Banco Rosa{% endblock %}
+{% block content %}
+<section class="main-container">
+  <div class="content-wrapper row align-items-center">
+    <div class="left-section col-lg-6">
+      <h1 class="main-title">Banco Rosa</h1>
+      <p class="main-message">Tu banco de confianza con soluciones simples, seguras y modernas.</p>
+      <p class="subtitle-message">Crea tu cuenta, administra tus fondos y monitorea tus movimientos en una plataforma clara y accesible.</p>
+      <a class="btn btn-primary btn-lg me-2" href="{% url 'register' %}">Crear Cuenta</a>
+      <a class="btn btn-outline-light btn-lg" href="{% url 'banco' %}">Conocer más</a>
+    </div>
+    <div class="right-section col-lg-6 text-center">
+      <img src="https://images.unsplash.com/photo-1556740738-b6a63e27c4df?w=900" alt="Banco Rosa" class="img-fluid rounded-4 shadow-lg">
+    </div>
+  </div>
+</section>
+{% endblock %}

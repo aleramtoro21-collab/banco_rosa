@@ -1,0 +1,15 @@
+{% extends 'base.html' %}
+{% block title %}Banco - Banco Rosa{% endblock %}
+{% block content %}
+<div class="row align-items-center">
+  <div class="col-lg-6">
+    <h1 class="display-5">Banco Rosa</h1>
+    <p class="lead">Tu banco de confianza, con una plataforma segura y clara para gestionar tu dinero.</p>
+    <p>Regístrate para comenzar a usar tu cuenta, ver movimientos, hacer depósitos y retiros.</p>
+    <a class="btn btn-outline-primary" href="{% url 'register' %}">Crear cuenta</a>
+  </div>
+  <div class="col-lg-6 text-center">
+    <img src="https://images.unsplash.com/photo-1556740738-b6a63e27c4df?w=800" alt="Banco" class="img-fluid rounded-4 shadow">
+  </div>
+</div>
+{% endblock %}

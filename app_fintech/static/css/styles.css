@@ -1,0 +1,144 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #f5e6f0 0%, #e8d4e8 100%);
+    min-height: 100vh;
+}
+
+.nav-bg {
+    background: linear-gradient(90deg, #d946a6 0%, #e879b2 100%);
+}
+
+main {
+    min-height: calc(100vh - 220px);
+}
+
+.main-container {
+    width: 100%;
+}
+
+.content-wrapper {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+    align-items: center;
+    padding: 2rem 0;
+}
+
+.main-title {
+    font-size: clamp(2.75rem, 4vw, 4rem);
+    color: #d946a6;
+    margin-bottom: 1rem;
+    font-weight: 800;
+    text-shadow: 2px 2px 10px rgba(0, 0, 0, 0.08);
+}
+
+.main-message {
+    font-size: 1.45rem;
+    color: #333;
+    margin-bottom: 1.25rem;
+    font-weight: 600;
+}
+
+.subtitle-message {
+    font-size: 1.05rem;
+    color: #444;
+    line-height: 1.75;
+}
+
+.right-section img {
+    width: 100%;
+    border-radius: 30px;
+    box-shadow: 0 20px 60px rgba(217, 70, 166, 0.25);
+    transition: transform 0.3s ease;
+}
+
+.right-section img:hover {
+    transform: translateY(-8px);
+}
+
+.footer {
+    background: white;
+    border-top: 4px solid #d946a6;
+}
+
+.registration-container,
+.account-container {
+    display: flex;
+    justify-content: center;
+    padding: 2rem 0;
+}
+
+.registration-card,
+.account-card {
+    background: white;
+    border-radius: 28px;
+    box-shadow: 0 24px 80px rgba(217, 70, 166, 0.15);
+}
+
+.registration-card {
+    max-width: 500px;
+    padding: 3rem;
+}
+
+.registration-card h2,
+.account-card h2 {
+    color: #d946a6;
+    margin-bottom: 1.5rem;
+}
+
+.form-control {
+    border-radius: 14px;
+    border: 1px solid #e8d4e8;
+}
+
+.form-control:focus {
+    border-color: #d946a6;
+    box-shadow: 0 0 0 0.2rem rgba(217, 70, 166, 0.15);
+}
+
+.account-wrapper {
+    display: grid;
+    gap: 2rem;
+}
+
+.account-card {
+    padding: 2.5rem;
+}
+
+.list-group-item {
+    border: none;
+    border-radius: 16px;
+    margin-bottom: 0.75rem;
+    background: #fbf0fb;
+}
+
+.btn-outline-light {
+    color: white;
+    border-color: rgba(255, 255, 255, 0.75);
+}
+
+.btn-outline-light:hover {
+    background: rgba(255, 255, 255, 0.2);
+}
+
+@media (max-width: 991px) {
+    .content-wrapper,
+    .account-wrapper {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 576px) {
+    .registration-card,
+    .account-card {
+        border-radius: 20px;
+        padding: 2rem;
+    }
+}

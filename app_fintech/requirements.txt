@@ -1,0 +1,3 @@
+Django==6.0.6
+
+# Si usas la interfaz React moderna en /Rosa/frontend, necesitarás Node.js y dependencias de npm para el frontend.
