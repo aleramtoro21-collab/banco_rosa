@@ -21,3 +21,9 @@ rad.json
 *.flf
 #Test results file
 TestResults.xml
+# Python virtual environment 
+*.venv/
+# Database files
+db.sqlite3
+## Python cache files
+*__pycache__/
